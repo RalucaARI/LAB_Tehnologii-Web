@@ -1,0 +1,14 @@
+@import url("review_form.css");
+
+button {
+    background: #c0392b;
+}
+
+button:hover {
+    background: #962d22;
+}
+
+.review-container p {
+    text-align: center;
+    line-height: 1.6;
+}

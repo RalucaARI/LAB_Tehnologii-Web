@@ -23,7 +23,6 @@ body {
     margin: 0 auto;
 }
 
-/* HEADER */
 header {
     background-color: #a45bb5;
     color: white;
@@ -52,7 +51,7 @@ header nav a:hover {
     color: #f9dce8;
 }
 
-/* MAIN */
+
 main {
     width: 90%;
     margin: 0 auto;
@@ -101,7 +100,6 @@ main {
     background-color: #914ba3;
 }
 
-/* FOOTER */
 footer {
     background-color: #a45bb5;
     color: white;
@@ -124,9 +122,6 @@ footer a:hover {
 }
 
 
-/* RESPONSIVE DESIGN */
-
-/* Pentru ecrane mai mici de 900px */
 @media (max-width: 900px) {
     main {
         width: 90%;
@@ -141,7 +136,6 @@ footer a:hover {
     }
 }
 
-/* Pentru telefoane si ecrane sub 750px */
 @media (max-width: 750px) {
     main {
         width: 100%;
@@ -166,4 +160,44 @@ footer a:hover {
     header h1 {
         font-size: 22px;
     }
+}
+
+.reviews-section {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #263039;
+    color: white;
+    border-radius: 10px;
+}
+
+.reviews-section h2 {
+    text-align: center;
+}
+
+.reviews-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.reviews-section li {
+    padding: 15px;
+    margin-bottom: 15px;
+    background: #35434f;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+.reviews-section a {
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 5px;
+    background: #416da8;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.reviews-section a:hover {
+    background: #315589;
 }
